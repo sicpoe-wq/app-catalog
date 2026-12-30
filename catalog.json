@@ -1,0 +1,663 @@
+{
+  "owner": "sicpoe-wq",
+  "catalogRepo": "app-catalog",
+  "catalogVersion": "1.2.0",
+  "manifestUrl": "https://raw.githubusercontent.com/sicpoe-wq/app-catalog/main/catalog.json",
+  "selfUpdate": {
+    "repo": "app-catalog",
+    "androidAsset": "AppCatalog.apk",
+    "windowsAsset": "AppCatalog-Windows.zip"
+  },
+  "apps": [
+    {
+      "id": "ai-hub",
+      "name": "AI Hub",
+      "description": "Hybrid multi-AI Android app with a web hub and native API chat.",
+      "originalPlatform": "Android",
+      "framework": "Unknown (release APK only; source not in the public repo)",
+      "githubRepo": "ai-hub-android",
+      "private": false,
+      "sourceReachable": false,
+      "android": true,
+      "pcStatus": "new PC version built",
+      "pcApp": "ai-hub",
+      "apkHint": "AI-Hub.apk",
+      "fallbackVersion": "v1.0.0",
+      "fallbackApk": "https://github.com/sicpoe-wq/ai-hub-android/releases/download/v1.0.0/AI-Hub.apk",
+      "packageName": "com.aihub.app",
+      "icon": "media/icons/ai-hub.png",
+      "screenshots": [
+        "media/screenshots/ai-hub-pc1.jpg",
+        "media/screenshots/ai-hub-gen2.jpg"
+      ]
+    },
+    {
+      "id": "recap",
+      "name": "Recap",
+      "description": "Spoiler-safe refresher for TV shows, games, books, and movies.",
+      "originalPlatform": "Android",
+      "framework": "Unknown (release APK only; source not in the public repo)",
+      "githubRepo": "recap-android",
+      "private": false,
+      "sourceReachable": false,
+      "android": true,
+      "pcStatus": "new PC version built",
+      "pcApp": "recap",
+      "apkHint": "recap-android.apk",
+      "fallbackVersion": "v1.0.0",
+      "fallbackApk": "https://github.com/sicpoe-wq/recap-android/releases/download/v1.0.0/recap-android.apk",
+      "packageName": "app.recap",
+      "icon": "media/icons/recap.png",
+      "screenshots": [
+        "media/screenshots/recap-pc1.jpg",
+        "media/screenshots/recap-gen2.jpg"
+      ]
+    },
+    {
+      "id": "vid-seek",
+      "name": "Vid Seek",
+      "description": "Search multiple video sites at once, with saved searches and saved videos.",
+      "originalPlatform": "Android",
+      "framework": "Unknown (release APK only; source not in the public repo)",
+      "githubRepo": "vid-seek",
+      "private": false,
+      "sourceReachable": false,
+      "android": true,
+      "pcStatus": "new PC version built",
+      "pcApp": "vid-seek",
+      "apkHint": "vid-seek-debug.apk",
+      "fallbackVersion": "v1.5",
+      "fallbackApk": "https://github.com/sicpoe-wq/vid-seek/releases/download/v1.5/vid-seek-debug.apk",
+      "packageName": "com.vidseek",
+      "icon": "media/icons/vid-seek.png",
+      "screenshots": [
+        "media/screenshots/vid-seek-pc1.jpg",
+        "media/screenshots/vid-seek-gen2.jpg"
+      ]
+    },
+    {
+      "id": "grok-cast",
+      "name": "Grok Cast",
+      "description": "Save AI video characters, worlds, and reuse them in Grok video generations.",
+      "originalPlatform": "Android",
+      "framework": "Unknown (release APK only; source not in the public repo)",
+      "githubRepo": "grok-cast",
+      "private": false,
+      "sourceReachable": false,
+      "android": true,
+      "pcStatus": "new PC version built",
+      "pcApp": "grok-cast",
+      "apkHint": "grok-cast-debug.apk",
+      "fallbackVersion": "v2.1",
+      "fallbackApk": "https://github.com/sicpoe-wq/grok-cast/releases/download/v2.1/grok-cast-debug.apk",
+      "packageName": "app.grokcast",
+      "icon": "media/icons/grok-cast.png",
+      "screenshots": [
+        "media/screenshots/grok-cast-pc1.jpg",
+        "media/screenshots/grok-cast-gen2.jpg"
+      ]
+    },
+    {
+      "id": "companion",
+      "name": "Companion",
+      "description": "Chat with an AI character who visually expresses emotion. Cartoon and semi-realistic looks.",
+      "originalPlatform": "Android",
+      "framework": "Flutter / Dart",
+      "githubRepo": "companion",
+      "private": false,
+      "sourceReachable": true,
+      "android": true,
+      "pcStatus": "new PC version built",
+      "pcApp": "companion",
+      "apkHint": "Companion-v1.2.apk",
+      "fallbackVersion": "v1.2",
+      "fallbackApk": "https://github.com/sicpoe-wq/companion/releases/download/v1.2/Companion-v1.2.apk",
+      "packageName": "com.tim.companion",
+      "icon": "media/icons/companion.png",
+      "screenshots": [
+        "media/screenshots/companion-1.jpg",
+        "media/screenshots/companion-2.jpg",
+        "media/screenshots/companion-3.jpg"
+      ]
+    },
+    {
+      "id": "nfl-gridiron",
+      "name": "NFL Gridiron",
+      "description": "NFL rosters, stats, injuries, schedules, scores, standings, leaders, and news.",
+      "originalPlatform": "Android",
+      "framework": "Kotlin / Jetpack Compose",
+      "githubRepo": "nfl-hub",
+      "private": false,
+      "sourceReachable": true,
+      "android": true,
+      "pcStatus": "new PC version built",
+      "pcApp": "nfl-gridiron",
+      "apkHint": "NFL-Gridiron-v1.13.apk",
+      "fallbackVersion": "v1.13-public",
+      "fallbackApk": "https://github.com/sicpoe-wq/nfl-hub/releases/download/v1.13-public/NFL-Gridiron-v1.13.apk",
+      "packageName": "com.tim.nflhub",
+      "icon": "media/icons/nfl-gridiron.png",
+      "screenshots": [
+        "media/screenshots/nfl-gridiron-pc1.jpg",
+        "media/screenshots/nfl-gridiron-gen2.jpg"
+      ]
+    },
+    {
+      "id": "odd-animals",
+      "name": "Odd Animals",
+      "description": "A random little-known animal with a photo and interesting facts.",
+      "originalPlatform": "Android",
+      "framework": "Flutter / Dart",
+      "githubRepo": "odd-animals",
+      "private": false,
+      "sourceReachable": true,
+      "android": true,
+      "pcStatus": "new PC version built",
+      "pcApp": "odd-animals",
+      "apkHint": "OddAnimals-v1.0.apk",
+      "fallbackVersion": "v1.0",
+      "fallbackApk": "https://github.com/sicpoe-wq/odd-animals/releases/download/v1.0/OddAnimals-v1.0.apk",
+      "packageName": "com.tim.odd_animals",
+      "icon": "media/icons/odd-animals.png",
+      "screenshots": [
+        "media/screenshots/odd-animals-1.jpg",
+        "media/screenshots/odd-animals-2.jpg",
+        "media/screenshots/odd-animals-pc1.jpg"
+      ]
+    },
+    {
+      "id": "mercer-lockup",
+      "name": "Mercer County Lockup",
+      "description": "Mercer County PA jail roster, hearings, docket links, and local news.",
+      "originalPlatform": "Android",
+      "framework": "Kotlin / Jetpack Compose",
+      "githubRepo": "mercer-court-info",
+      "private": false,
+      "sourceReachable": true,
+      "android": true,
+      "pcStatus": "new PC version built",
+      "pcApp": "mercer-lockup",
+      "apkHint": "mercer-county-lockup.apk",
+      "fallbackVersion": "v1.4",
+      "fallbackApk": "https://github.com/sicpoe-wq/mercer-court-info/releases/download/v1.4/mercer-county-lockup.apk",
+      "packageName": "com.example.mercercourt",
+      "icon": "media/icons/mercer-lockup.png",
+      "screenshots": [
+        "media/screenshots/mercer-lockup-pc1.jpg",
+        "media/screenshots/mercer-lockup-gen2.jpg"
+      ]
+    },
+    {
+      "id": "game-hub",
+      "name": "Game Hub",
+      "description": "Android game launcher with Word Search, Water Sort, Chess, Heartbound, and Claw Machine.",
+      "originalPlatform": "Android",
+      "framework": "Kotlin / Jetpack Compose",
+      "githubRepo": "game-hub",
+      "private": false,
+      "sourceReachable": true,
+      "android": true,
+      "pcStatus": "new PC version built",
+      "pcApp": "game-hub",
+      "apkHint": "gamehub-v2.2.apk",
+      "fallbackVersion": "v2.2-debug",
+      "fallbackApk": "https://github.com/sicpoe-wq/game-hub/releases/download/v2.2-debug/gamehub-v2.2.apk",
+      "packageName": "com.tim.gamehub",
+      "icon": "media/icons/game-hub.png",
+      "screenshots": [
+        "media/screenshots/game-hub-1.jpg",
+        "media/screenshots/game-hub-2.jpg",
+        "media/screenshots/game-hub-3.jpg"
+      ]
+    },
+    {
+      "id": "fieldnote",
+      "name": "Fieldnote",
+      "description": "Stock market app with company pages, search, and related tickers.",
+      "originalPlatform": "Android",
+      "framework": "Unknown (release-only public repo)",
+      "githubRepo": "fieldnote",
+      "private": false,
+      "sourceReachable": false,
+      "android": true,
+      "pcStatus": "new PC version built",
+      "pcApp": "fieldnote",
+      "apkHint": "fieldnote-1.5.1-debug.apk",
+      "fallbackVersion": "v1.5.1",
+      "fallbackApk": "https://github.com/sicpoe-wq/fieldnote/releases/download/v1.5.1/fieldnote-1.5.1-debug.apk",
+      "packageName": "com.fieldnote.markets",
+      "icon": "media/icons/fieldnote.png",
+      "screenshots": [
+        "media/screenshots/fieldnote-pc1.jpg",
+        "media/screenshots/fieldnote-gen2.jpg"
+      ]
+    },
+    {
+      "id": "imagine-pad",
+      "name": "Imagine Pad",
+      "description": "Free AI image generator with styles, batch, history, and prompt enhance.",
+      "originalPlatform": "Android",
+      "framework": "Flutter / Dart",
+      "githubRepo": "imagine-pad",
+      "private": false,
+      "sourceReachable": true,
+      "android": true,
+      "pcStatus": "new PC version built",
+      "pcApp": "imagine-pad",
+      "apkHint": "ImaginePad.apk",
+      "fallbackVersion": "v0.3.0",
+      "fallbackApk": "https://github.com/sicpoe-wq/imagine-pad/releases/download/v0.3.0/ImaginePad.apk",
+      "packageName": "com.tim.imagine_pad",
+      "icon": "media/icons/imagine-pad.png",
+      "screenshots": [
+        "media/screenshots/imagine-pad-pc1.jpg",
+        "media/screenshots/imagine-pad-gen2.jpg"
+      ]
+    },
+    {
+      "id": "clip-overlay",
+      "name": "Clip Overlay",
+      "description": "Video and image editor with storyboard tools for planning AI videos from clips.",
+      "originalPlatform": "Android + Windows",
+      "framework": "Android APK + Windows PC app (public release repo)",
+      "githubRepo": "clip-overlay-releases",
+      "private": false,
+      "sourceReachable": false,
+      "android": true,
+      "pcStatus": "already-PC",
+      "pcDownloadRepo": "clip-overlay-releases",
+      "pcTagHint": "pc-",
+      "apkHint": "ClipOverlay-3.27-debug.apk",
+      "fallbackVersion": "v3.27",
+      "fallbackApk": "https://github.com/sicpoe-wq/clip-overlay-releases/releases/download/v3.27/ClipOverlay-3.27-debug.apk",
+      "fallbackPc": "https://github.com/sicpoe-wq/clip-overlay-releases/releases/download/pc-v2.0.0/ClipOverlay-PC-2.0.0-portable.exe",
+      "fallbackPcZip": "https://github.com/sicpoe-wq/clip-overlay-releases/releases/download/pc-v2.0.0/ClipOverlay-PC-2.0.0-win-x64.zip",
+      "packageName": "com.tim.clipoverlay",
+      "icon": "media/icons/clip-overlay.png",
+      "screenshots": [
+        "media/screenshots/clip-overlay-gen1.jpg",
+        "media/screenshots/clip-overlay-gen2.jpg"
+      ]
+    },
+    {
+      "id": "nearby-eats",
+      "name": "Nearby Eats",
+      "description": "Find restaurants, fast food, and cafes nearby, with menu links.",
+      "originalPlatform": "Android",
+      "framework": "Flutter / Dart",
+      "githubRepo": "nearby-eats",
+      "private": false,
+      "sourceReachable": true,
+      "android": true,
+      "pcStatus": "new PC version built",
+      "pcApp": "nearby-eats",
+      "apkHint": "NearbyEats-debug.apk",
+      "fallbackVersion": "v0.4.0-debug",
+      "fallbackApk": "https://github.com/sicpoe-wq/nearby-eats/releases/download/v0.4.0-debug/NearbyEats-debug.apk",
+      "packageName": "com.tim.nearby_eats",
+      "icon": "media/icons/nearby-eats.png",
+      "screenshots": [
+        "media/screenshots/nearby-eats-pc1.jpg",
+        "media/screenshots/nearby-eats-gen2.jpg"
+      ]
+    },
+    {
+      "id": "guild-roster",
+      "name": "Guild Roster",
+      "description": "WoW guild roster with roles, levels, and professions. Installable web app plus Android APK.",
+      "originalPlatform": "Android + Web/PWA",
+      "framework": "HTML PWA (built files) + APK",
+      "githubRepo": "guild-roster-web",
+      "private": false,
+      "sourceReachable": true,
+      "android": true,
+      "pcStatus": "already-PC",
+      "pcUrl": "https://sicpoe-wq.github.io/guild-roster-web/",
+      "pcApp": "guild-roster",
+      "apkHint": "guild-roster.apk",
+      "fallbackVersion": "app-v0.21.0",
+      "fallbackApk": "https://github.com/sicpoe-wq/guild-roster-web/releases/download/app-v0.21.0/guild-roster.apk",
+      "packageName": "com.sicpoe.guildroster",
+      "icon": "media/icons/guild-roster.png",
+      "screenshots": [
+        "media/screenshots/guild-roster-pc1.jpg",
+        "media/screenshots/guild-roster-gen2.jpg"
+      ]
+    },
+    {
+      "id": "pa-politics",
+      "name": "PA Politics",
+      "description": "Pennsylvania seats, officeholders, candidates, results, votes, and floor schedules.",
+      "originalPlatform": "Android",
+      "framework": "Android (source private; public APK + public data feed)",
+      "githubRepo": "pa-politics-releases",
+      "sourceRepo": "pa-politics",
+      "private": true,
+      "sourceReachable": false,
+      "android": true,
+      "pcStatus": "new PC version built",
+      "pcApp": "pa-politics",
+      "apkHint": "PA-Politics-V2.0.apk",
+      "fallbackVersion": "v2.0",
+      "fallbackApk": "https://github.com/sicpoe-wq/pa-politics-releases/releases/download/v2.0/PA-Politics-V2.0.apk",
+      "packageName": "com.sicpoe.papolitics",
+      "icon": "media/icons/pa-politics.png",
+      "screenshots": [
+        "media/screenshots/pa-politics-pc1.jpg",
+        "media/screenshots/pa-politics-gen2.jpg"
+      ],
+      "needsPublicMirror": false,
+      "notes": "Source is private; the existing public APK mirror is used for downloads."
+    },
+    {
+      "id": "personal-inventory",
+      "name": "Personal Inventory",
+      "description": "Offline-first inventory for collections, with optional catalog search and news.",
+      "originalPlatform": "Android",
+      "framework": "Android (source private; public APK)",
+      "githubRepo": "personal-inventory-releases",
+      "sourceRepo": "personal-inventory",
+      "private": true,
+      "sourceReachable": false,
+      "android": true,
+      "pcStatus": "new PC version built",
+      "pcApp": "personal-inventory",
+      "apkHint": "PI-V1.3.apk",
+      "fallbackVersion": "v1.3",
+      "fallbackApk": "https://github.com/sicpoe-wq/personal-inventory-releases/releases/download/v1.3/PI-V1.3.apk",
+      "packageName": "com.sicpoe.personalinventory",
+      "icon": "media/icons/personal-inventory.png",
+      "screenshots": [
+        "media/screenshots/personal-inventory-pc1.jpg",
+        "media/screenshots/personal-inventory-gen2.jpg"
+      ],
+      "needsPublicMirror": false,
+      "notes": "Source is private; the existing public APK mirror is used for downloads."
+    },
+    {
+      "id": "orbital-pulse",
+      "name": "Orbital Pulse",
+      "description": "News, launches, and videos for Elon projects, AI, robotics, and space tech.",
+      "originalPlatform": "Android",
+      "framework": "Flutter / Dart",
+      "githubRepo": "orbital-pulse",
+      "private": false,
+      "sourceReachable": true,
+      "android": true,
+      "pcStatus": "new PC version built",
+      "pcApp": "orbital-pulse",
+      "apkHint": "OrbitalPulse-debug.apk",
+      "fallbackVersion": "v0.4.0-debug",
+      "fallbackApk": "https://github.com/sicpoe-wq/orbital-pulse/releases/download/v0.4.0-debug/OrbitalPulse-debug.apk",
+      "packageName": "com.tim.orbital_pulse",
+      "icon": "media/icons/orbital-pulse.png",
+      "screenshots": [
+        "media/screenshots/orbital-pulse-pc1.jpg",
+        "media/screenshots/orbital-pulse-gen2.jpg"
+      ]
+    },
+    {
+      "id": "orbitfall",
+      "name": "Orbitfall",
+      "description": "3D planet world builder: sculpt terrain, drop landmarks, and keep worlds in sync.",
+      "originalPlatform": "Web",
+      "framework": "Next.js / Three.js (Origin repo tim-8nhh0/orbitfall-9522)",
+      "githubRepo": null,
+      "originRepo": "tim-8nhh0/orbitfall-9522",
+      "private": true,
+      "sourceReachable": true,
+      "android": false,
+      "pcStatus": "already-PC",
+      "pcApp": "orbitfall",
+      "notes": "Source lives on Origin branches cursor/orbitfall-world-builder-76ac and cursor/orbitfall-visual-overhaul-76ac. Main is only a placeholder README. No public Android APK.",
+      "icon": "media/icons/orbitfall.png",
+      "screenshots": [
+        "media/screenshots/orbitfall-gen1.jpg",
+        "media/screenshots/orbitfall-gen2.jpg"
+      ]
+    },
+    {
+      "id": "wow-forever-companion",
+      "name": "WoW Forever Companion",
+      "description": "World of Warcraft companion app.",
+      "originalPlatform": "Android (reported)",
+      "framework": "Unknown",
+      "githubRepo": "wow-forever-companion",
+      "private": true,
+      "sourceReachable": false,
+      "android": true,
+      "pcStatus": "not done",
+      "notes": "Private repo. Downloads use the GitHub token in Settings. Not mirrored to a public release.",
+      "icon": "media/icons/wow-forever-companion.png",
+      "screenshots": [
+        "media/screenshots/wow-forever-companion-gen1.jpg",
+        "media/screenshots/wow-forever-companion-gen2.jpg"
+      ],
+      "needsPublicMirror": true
+    },
+    {
+      "id": "game-hub-private",
+      "name": "Game Hub Private",
+      "description": "Private Game Hub build, including the likeness chess set.",
+      "originalPlatform": "Android (reported)",
+      "framework": "Unknown",
+      "githubRepo": "game-hub-private",
+      "private": true,
+      "sourceReachable": false,
+      "android": true,
+      "pcStatus": "not done",
+      "notes": "Private repo. Downloads use the GitHub token in Settings. Not mirrored to a public release.",
+      "icon": "media/icons/game-hub-private.png",
+      "screenshots": [
+        "media/screenshots/game-hub-private-gen1.jpg",
+        "media/screenshots/game-hub-private-gen2.jpg"
+      ],
+      "needsPublicMirror": true
+    },
+    {
+      "id": "media-date-sorter",
+      "name": "Media Date Sorter",
+      "description": "Windows tool that sorts media files by date.",
+      "originalPlatform": "Windows",
+      "framework": "Windows .exe (reported)",
+      "githubRepo": "media-date-sorter",
+      "private": true,
+      "sourceReachable": false,
+      "android": false,
+      "pcStatus": "already-PC",
+      "notes": "Private repo. Downloads use the GitHub token in Settings. Not mirrored to a public release.",
+      "icon": "media/icons/media-date-sorter.png",
+      "screenshots": [
+        "media/screenshots/media-date-sorter-gen1.jpg",
+        "media/screenshots/media-date-sorter-gen2.jpg"
+      ],
+      "needsPublicMirror": true
+    },
+    {
+      "id": "wow-guild-roster",
+      "name": "WoW Guild Roster",
+      "description": "Guild roster source project related to the public Guild Roster web app.",
+      "originalPlatform": "Unknown / likely web or Android",
+      "framework": "Unknown",
+      "githubRepo": "wow-guild-roster",
+      "private": true,
+      "sourceReachable": false,
+      "android": false,
+      "pcStatus": "already-PC",
+      "pcUrl": "https://sicpoe-wq.github.io/guild-roster-web/",
+      "notes": "Private repo. Downloads use the GitHub token in Settings. Not mirrored to a public release.",
+      "icon": "media/icons/wow-guild-roster.png",
+      "screenshots": [
+        "media/screenshots/wow-guild-roster-gen1.jpg",
+        "media/screenshots/wow-guild-roster-gen2.jpg"
+      ],
+      "needsPublicMirror": true
+    },
+    {
+      "id": "android-calculator",
+      "name": "Calculator Vault",
+      "description": "Calculator-disguised password vault.",
+      "originalPlatform": "Android",
+      "framework": "Unknown",
+      "githubRepo": "android-calculator",
+      "private": true,
+      "sourceReachable": false,
+      "android": true,
+      "pcStatus": "not done",
+      "notes": "Private repo. Downloads use the GitHub token in Settings. Not mirrored to a public release.",
+      "icon": "media/icons/android-calculator.png",
+      "screenshots": [
+        "media/screenshots/android-calculator-gen1.jpg",
+        "media/screenshots/android-calculator-gen2.jpg"
+      ],
+      "needsPublicMirror": true
+    },
+    {
+      "id": "steam-remote-control",
+      "name": "Steam Remote Control",
+      "description": "Windows host plus Android remote for Steam.",
+      "originalPlatform": "Windows host + Android remote",
+      "framework": "Unknown",
+      "githubRepo": "steam-remote-control",
+      "private": true,
+      "sourceReachable": false,
+      "android": true,
+      "pcStatus": "already-PC",
+      "notes": "Private repo. Downloads use the GitHub token in Settings. Not mirrored to a public release.",
+      "icon": "media/icons/steam-remote-control.png",
+      "screenshots": [
+        "media/screenshots/steam-remote-control-gen1.jpg",
+        "media/screenshots/steam-remote-control-gen2.jpg"
+      ],
+      "needsPublicMirror": true
+    },
+    {
+      "id": "pi-keys",
+      "name": "Pi Keys",
+      "description": "Pi keys utility.",
+      "originalPlatform": "Unknown",
+      "framework": "Unknown",
+      "githubRepo": "pi-keys",
+      "private": true,
+      "sourceReachable": false,
+      "android": false,
+      "pcStatus": "not done",
+      "notes": "Private repo. Downloads use the GitHub token in Settings. Not mirrored to a public release.",
+      "icon": "media/icons/pi-keys.png",
+      "screenshots": [
+        "media/screenshots/pi-keys-gen1.jpg",
+        "media/screenshots/pi-keys-gen2.jpg"
+      ],
+      "needsPublicMirror": true
+    },
+    {
+      "id": "torrent-meta-search",
+      "name": "Torrent Meta Search",
+      "description": "Torrent meta-search PWA and APK.",
+      "originalPlatform": "PWA + Android",
+      "framework": "Unknown",
+      "githubRepo": "torrent-meta-search",
+      "private": true,
+      "sourceReachable": false,
+      "android": true,
+      "pcStatus": "not done",
+      "notes": "Private repo. Downloads use the GitHub token in Settings. Not mirrored to a public release.",
+      "icon": "media/icons/torrent-meta-search.png",
+      "screenshots": [
+        "media/screenshots/torrent-meta-search-gen1.jpg",
+        "media/screenshots/torrent-meta-search-gen2.jpg"
+      ],
+      "needsPublicMirror": true
+    },
+    {
+      "id": "minidoc",
+      "name": "MiniDoc",
+      "description": "Android document app built by an earlier cloud agent.",
+      "originalPlatform": "Android",
+      "framework": "Unknown",
+      "githubRepo": null,
+      "private": false,
+      "sourceReachable": false,
+      "android": true,
+      "pcStatus": "not done",
+      "notes": "source not reachable (cloud agent bc-97694c0b-a373-5e75-a835-62f4d1e72bb7 was not accessible).",
+      "icon": "media/icons/minidoc.png",
+      "screenshots": [
+        "media/screenshots/minidoc-gen1.jpg",
+        "media/screenshots/minidoc-gen2.jpg"
+      ]
+    },
+    {
+      "id": "musi",
+      "name": "Musi",
+      "description": "Song ID and Suno prompt app built by an earlier cloud agent.",
+      "originalPlatform": "Unknown",
+      "framework": "Unknown",
+      "githubRepo": null,
+      "private": false,
+      "sourceReachable": false,
+      "android": true,
+      "pcStatus": "not done",
+      "notes": "source not reachable (cloud agent bc-38e33a4a-856f-52d1-b114-b70f547ad079 was not accessible).",
+      "icon": "media/icons/musi.png",
+      "screenshots": [
+        "media/screenshots/musi-gen1.jpg",
+        "media/screenshots/musi-gen2.jpg"
+      ]
+    },
+    {
+      "id": "android-search",
+      "name": "Android Search Engine",
+      "description": "Android search engine APK built by an earlier cloud agent.",
+      "originalPlatform": "Android",
+      "framework": "Unknown",
+      "githubRepo": null,
+      "private": false,
+      "sourceReachable": false,
+      "android": true,
+      "pcStatus": "not done",
+      "notes": "source not reachable (cloud agent bc-7d72da22-4bf9-5e61-a2ba-9dd10b863b23 was not accessible).",
+      "icon": "media/icons/android-search.png",
+      "screenshots": [
+        "media/screenshots/android-search-gen1.jpg",
+        "media/screenshots/android-search-gen2.jpg"
+      ]
+    },
+    {
+      "id": "clearbrowser",
+      "name": "ClearBrowser",
+      "description": "Ad-blocking browser built by an earlier cloud agent.",
+      "originalPlatform": "Android",
+      "framework": "Unknown",
+      "githubRepo": null,
+      "private": false,
+      "sourceReachable": false,
+      "android": true,
+      "pcStatus": "not done",
+      "notes": "source not reachable (cloud agent bc-40bfcc42-37c3-5975-87dd-424d06ae300a was not accessible).",
+      "icon": "media/icons/clearbrowser.png",
+      "screenshots": [
+        "media/screenshots/clearbrowser-gen1.jpg",
+        "media/screenshots/clearbrowser-gen2.jpg"
+      ]
+    },
+    {
+      "id": "save-to-downloads",
+      "name": "Save to Downloads",
+      "description": "Share-sheet app that saves incoming files to Downloads.",
+      "originalPlatform": "Android",
+      "framework": "Unknown",
+      "githubRepo": null,
+      "private": false,
+      "sourceReachable": false,
+      "android": true,
+      "pcStatus": "phone-only",
+      "notes": "Phone-only: Android share-sheet file saver. Source also not reachable (agents bc-03429ca4-46e8-5b00-9fc9-f0b44489b586 / bc-dcbe4ebd-56e9-58e9-a38f-1eeed1f111e2).",
+      "icon": "media/icons/save-to-downloads.png",
+      "screenshots": [
+        "media/screenshots/save-to-downloads-gen1.jpg",
+        "media/screenshots/save-to-downloads-gen2.jpg"
+      ]
+    }
+  ]
+}
